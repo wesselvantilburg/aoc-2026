@@ -6,9 +6,7 @@ function findSquaresFrom([startX, startY]: [x: number, y: number]): number {
 
   for (let x = startX + 1; x < grid[startY]!.length; x++) {
     for (let y = startY; y < grid.length; y++) {
-      const char = grid[y]![x];
-
-      if (char !== "#") continue;
+      if (grid[y]?.[x] !== "#") continue;
       // Second tree found
 
       // Continue looking for trees using delta x and y
