@@ -14,3 +14,5 @@ This repository contains my solutions for the Advent of Code 2026 challenges. Th
 | 1.2 |                     | [01/two.ts](src/days/01/two.ts) | Easy       | `0.65`        |
 | 2.1 | Fulminating Farmland           | [02/one.ts](src/days/02/one.ts) | Easy       | `0.42`      |
 | 2.2 |                     | [02/two.ts](src/days/02/two.ts) | Easy       | `1.56`      |
+| 3.1 | Foggy Forest                    | [03/one.ts](src/days/03/one.ts) | Easy       | `1.63`      |
+| 3.2 |                     | [03/two.ts](src/days/03/two.ts) | Easy       | `65.74`      |
